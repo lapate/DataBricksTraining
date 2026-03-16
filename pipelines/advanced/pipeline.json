@@ -1,0 +1,28 @@
+{
+  "name": "lakeflow_lab_advanced_mvs",
+  "edition": "ADVANCED",
+  "channel": "CURRENT",
+  "catalog": "lakeflow_lab",
+  "target": "gold",
+  "storage": "dbfs:/pipelines/advanced_mvs",
+  "continuous": false,
+  "development": true,
+  "photon": true,
+  "libraries": [
+    {
+      "file": {
+        "path": "/bronze/landing_mvs.py"
+      }
+    },
+    {
+      "file": {
+        "path": "/silver/conformed_mvs.py"
+      }
+    },
+    {
+      "file": {
+        "path": "/gold/dimensional_mvs.py"
+      }
+    }
+  ]
+}

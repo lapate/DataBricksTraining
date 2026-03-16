@@ -1,0 +1,97 @@
+bundle:
+  name: lakeflow-governed-labs-v4
+
+variables:
+  catalog:
+    default: lakeflow_lab
+  repo_root:
+    default: /Repos/<your-repo-path>
+
+resources:
+  pipelines:
+    bronze:
+      name: lakeflow_lab_bronze
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: bronze
+      storage: dbfs:/pipelines/bronze
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/bronze/orders_bronze.py
+
+    silver:
+      name: lakeflow_lab_silver
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: silver
+      storage: dbfs:/pipelines/silver
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/silver/orders_silver.py
+
+    gold:
+      name: lakeflow_lab_gold
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: gold
+      storage: dbfs:/pipelines/gold
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/gold/daily_revenue_gold.py
+
+    advanced_mvs:
+      name: lakeflow_lab_advanced_mvs
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: gold
+      storage: dbfs:/pipelines/advanced_mvs
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/advanced/bronze/landing_mvs.py
+        - file:
+            path: ${var.repo_root}/pipelines/advanced/silver/conformed_mvs.py
+        - file:
+            path: ${var.repo_root}/pipelines/advanced/gold/dimensional_mvs.py
+
+    cdc_scd1:
+      name: lakeflow_lab_cdc_scd1
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: gold
+      storage: dbfs:/pipelines/cdc_scd1
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/cdc/cdc_scd1.py
+
+    cdc_scd2:
+      name: lakeflow_lab_cdc_scd2
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: gold
+      storage: dbfs:/pipelines/cdc_scd2
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/cdc/cdc_scd2.py
+
+    autoloader_bronze:
+      name: lakeflow_lab_autoloader_bronze
+      edition: ADVANCED
+      channel: CURRENT
+      catalog: ${var.catalog}
+      target: bronze
+      storage: dbfs:/pipelines/autoloader_bronze
+      libraries:
+        - file:
+            path: ${var.repo_root}/pipelines/incremental/autoloader_orders_bronze.py
+
+targets:
+  dev:
+    default: true
+    workspace:
+      host: ${DATABRICKS_HOST}

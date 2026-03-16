@@ -1,0 +1,18 @@
+{
+  "name": "lakeflow_lab_bronze",
+  "edition": "ADVANCED",
+  "channel": "CURRENT",
+  "catalog": "lakeflow_lab",
+  "target": "bronze",
+  "storage": "dbfs:/pipelines/bronze",
+  "continuous": false,
+  "development": true,
+  "photon": true,
+  "libraries": [
+    {
+      "file": {
+        "path": "/Repos/<your-repo-path>/pipelines/bronze/orders_bronze.py"
+      }
+    }
+  ]
+}

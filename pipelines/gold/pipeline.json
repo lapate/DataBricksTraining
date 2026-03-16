@@ -1,0 +1,18 @@
+{
+  "name": "lakeflow_lab_gold",
+  "edition": "ADVANCED",
+  "channel": "CURRENT",
+  "catalog": "lakeflow_lab",
+  "target": "gold",
+  "storage": "dbfs:/pipelines/gold",
+  "continuous": false,
+  "development": true,
+  "photon": true,
+  "libraries": [
+    {
+      "file": {
+        "path": "/Repos/<your-repo-path>/pipelines/gold/daily_revenue_gold.py"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+CREATE GROUP IF NOT EXISTS data_engineers;
+CREATE GROUP IF NOT EXISTS data_analysts;

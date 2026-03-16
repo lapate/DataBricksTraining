@@ -1,0 +1,11 @@
+employee_id,name,dept,country,operation,sequenceNum
+1,Alice,Sales,US,INSERT,1
+2,Bob,Eng,US,INSERT,2
+1,Alice,Sales,MX,UPDATE,3
+1,Alice,Sales,CA,UPDATE,4
+2,Bob,Eng,US,DELETE,5
+11,Alice,Sales,US,INSERT,11
+12,Bob,Eng,US,INSERT,12
+11,Alice,Sales,MX,UPDATE,13
+11,Alice,Sales,CA,UPDATE,14
+12,Bob,Eng,US,DELETE,15

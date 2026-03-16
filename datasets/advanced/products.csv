@@ -1,0 +1,41 @@
+product_id,product_name,category,sub_category,unit_price
+P0100,Premium Bundle,Services,Support,60.0
+P0101,Service Plan,Services,Support,10.0
+P0102,Gizmo,Hardware,Tools,40.0
+P0103,Premium Bundle,Services,Support,60.0
+P0104,Service Plan,Services,Support,10.0
+P0105,Premium Bundle,Services,Support,60.0
+P0106,Premium Bundle,Services,Support,60.0
+P0107,Gizmo,Hardware,Tools,40.0
+P0108,Service Plan,Services,Support,11.0
+P0109,Premium Bundle,Services,Support,61.0
+P0110,Widget,Hardware,Gadgets,26.0
+P0111,Gizmo,Hardware,Tools,41.0
+P0112,Gizmo,Hardware,Tools,41.0
+P0113,Widget,Hardware,Gadgets,26.0
+P0114,Service Plan,Services,Support,11.0
+P0115,Widget,Hardware,Gadgets,26.0
+P0116,Service Plan,Services,Support,12.0
+P0117,Premium Bundle,Services,Support,62.0
+P0118,Widget,Hardware,Gadgets,27.0
+P0119,Service Plan,Services,Support,12.0
+P0120,Gizmo,Hardware,Tools,42.0
+P0121,Gizmo,Hardware,Tools,42.0
+P0122,Premium Bundle,Services,Support,62.0
+P0123,Premium Bundle,Services,Support,62.0
+P0124,Premium Bundle,Services,Support,63.0
+P0125,Widget,Hardware,Gadgets,28.0
+P0126,Gizmo,Hardware,Tools,43.0
+P0127,Gizmo,Hardware,Tools,43.0
+P0128,Widget,Hardware,Gadgets,28.0
+P0129,Gizmo,Hardware,Tools,43.0
+P0130,Premium Bundle,Services,Support,63.0
+P0131,Service Plan,Services,Support,13.0
+P0132,Widget,Hardware,Gadgets,29.0
+P0133,Service Plan,Services,Support,14.0
+P0134,Premium Bundle,Services,Support,64.0
+P0135,Premium Bundle,Services,Support,64.0
+P0136,Gizmo,Hardware,Tools,44.0
+P0137,Premium Bundle,Services,Support,64.0
+P0138,Service Plan,Services,Support,14.0
+P0139,Premium Bundle,Services,Support,64.0
